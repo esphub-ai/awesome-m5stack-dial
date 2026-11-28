@@ -70,8 +70,8 @@ endif()
 idf_component_register(
     SRCS ${sources}
     PRIV_INCLUDE_DIRS ${includes}
-    PRIV_REQUIRES eh_agent driver esp_wifi esp_netif esp_event esp_timer esp_lcd efuse
-        bt nvs_flash esp_system freertos espressif__led_strip
+    PRIV_REQUIRES eh_agent driver esp_adc esp_wifi esp_netif esp_event esp_timer esp_lcd esp_pm efuse
+        bt lwip nvs_flash esp_system freertos espressif__led_strip
 )
 
 if(NOT CMAKE_BUILD_EARLY_EXPANSION)
