@@ -1,16 +1,7 @@
 diff --git a/components/LovyanGFX/src/lgfx/v1/platforms/esp32/common.cpp b/components/LovyanGFX/src/lgfx/v1/platforms/esp32/common.cpp
-index 661b984..f742eea 100644
+index 661b984..ce5a954 100644
 --- a/components/LovyanGFX/src/lgfx/v1/platforms/esp32/common.cpp
 +++ b/components/LovyanGFX/src/lgfx/v1/platforms/esp32/common.cpp
-@@ -82,7 +82,7 @@ Contributors:
-  #endif
- #endif
- 
--#if __has_include(<soc/i2c_periph.h>)
-+#if __has_include(<soc/i2c_periph.h>) && (ESP_IDF_VERSION < ESP_IDF_VERSION_VAL(5, 3, 0))
-  #include <soc/i2c_periph.h>
- #endif
- 
 @@ -312,7 +312,11 @@ namespace lgfx
          buscfg.max_transfer_sz = 1;
          buscfg.flags = SPICOMMON_BUSFLAG_MASTER;
@@ -23,6 +14,15 @@ index 661b984..f742eea 100644
  
          if (ESP_OK != spi_bus_initialize(static_cast<spi_host_device_t>(spi_host), &buscfg, dma_channel))
          {
+@@ -479,7 +483,7 @@ namespace lgfx
+  #define I2C_ACK_ERR_INT_RAW_M I2C_NACK_INT_RAW_M
+ #endif
+ 
+-#if __has_include(<soc/i2c_periph.h>)
++#if __has_include(<soc/i2c_periph.h>) && (ESP_IDF_VERSION < ESP_IDF_VERSION_VAL(5, 3, 0))
+     static periph_module_t getPeriphModule(int num)
+     {
+       return i2c_periph_signal[num].module;
 @@ -647,7 +651,7 @@ namespace lgfx
        }
  #if defined (CONFIG_IDF_TARGET_ESP32S3)
