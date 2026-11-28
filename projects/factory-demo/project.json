@@ -1,0 +1,13 @@
+{
+  "id": "55e65265-d83e-43ed-a248-a414beff6c22",
+  "name": "Dial Factory Demo",
+  "description": "Run the official M5Stack Dial user demo with rotary encoder launcher, capacitive touchscreen, RFID (RC522) reader, PCF8563 RTC, buzzer feedback, BLE server, and Wi-Fi scanner.",
+  "boards": [
+    "m5stack/dial"
+  ],
+  "upstream": "https://github.com/m5stack/M5Dial-UserDemo/tree/fda2374e1eca7f3506900d796610e8fb08e3f2d5",
+  "tags": [
+    "factory"
+  ],
+  "author_id": "m5stack"
+}

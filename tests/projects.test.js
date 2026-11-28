@@ -20,7 +20,7 @@ const sha256 = (bytes) => createHash("sha256").update(bytes).digest("hex");
 function makeFakeAppBin({
   chipId = 9,
   version = "1.0.0",
-  projectName = "display-shapes",
+  projectName = "factory-demo",
   idfVersion = "v5.5.4",
   elfShaHex = "ab".repeat(32),
   extraBytes = 64,
@@ -50,7 +50,7 @@ function makeFakeWebp(payload = "demo") {
 test("repository passes full manifest and entrypoint validation", async () => {
   const { sdk, projects } = await validateRepo();
   assert.match(sdk.tag, /^v\d+\.\d+\.\d+/);
-  const expectedSlugs = ["display-shapes"];
+  const expectedSlugs = ["factory-demo"];
   assert.equal(projects.length, expectedSlugs.length);
   const slugs = projects.map((p) => p.slug);
   for (const expected of expectedSlugs) {
@@ -81,7 +81,7 @@ test("planBuilds handles initial push, code edits, metadata-only edits, shared i
   const { projects } = await validateRepo();
   const all = projects.map((p) => ({ slug: p.slug, boards: p.boards }));
   const sha = "a".repeat(40);
-  const sample = all.find((p) => p.slug === "display-shapes");
+  const sample = all.find((p) => p.slug === "factory-demo");
   assert.ok(sample);
 
   const initial = planBuilds({ allProjects: all, changedFiles: null, sha });
@@ -303,11 +303,11 @@ test("syncProjectMetadata and publishReleaseDir exercise EspHub /v1 publish flow
 
     const synced = await syncProjectMetadata({
       project: {
-        slug: "display-shapes",
+        slug: "factory-demo",
         id: projectId,
         name: "Test Project",
         description: "Test description",
-        repo_path: "projects/display-shapes",
+        repo_path: "projects/factory-demo",
         images: [
           {
             file: "cover.webp",
@@ -339,7 +339,7 @@ test("syncProjectMetadata and publishReleaseDir exercise EspHub /v1 publish flow
     await writeFile(
       join(distDir, "build.json"),
       JSON.stringify({
-        project_slug: "display-shapes",
+        project_slug: "factory-demo",
         project_id: projectId,
         board_id: "m5stack/dial",
         soc: "esp32s3",

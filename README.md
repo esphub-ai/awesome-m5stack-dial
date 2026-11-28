@@ -12,7 +12,7 @@ EspHub projects and firmware examples for **M5Stack Dial** (`m5stack/dial`).
 
 | Slug | Name | Boards | EspHub Project ID |
 |---|---|---|---|
-| `display-shapes` | Dial Display Shapes | `m5stack/dial` | `61224c43-e1db-49c8-b5ac-8fdf67ef4233` |
+| `factory-demo` | Dial Factory Demo | `m5stack/dial` | `55e65265-d83e-43ed-a248-a414beff6c22` |
 
 ## Local Validation & Build
 
