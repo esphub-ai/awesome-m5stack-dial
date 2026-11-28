@@ -5,6 +5,18 @@
   "boards": [
     "m5stack/dial"
   ],
+  "images": [
+    {
+      "file": "images/cover.png",
+      "is_cover": true
+    },
+    {
+      "file": "images/rtc.png"
+    },
+    {
+      "file": "images/wifi-scan.png"
+    }
+  ],
   "upstream": "https://github.com/m5stack/M5Dial-UserDemo/tree/fda2374e1eca7f3506900d796610e8fb08e3f2d5",
   "tags": [
     "factory"
