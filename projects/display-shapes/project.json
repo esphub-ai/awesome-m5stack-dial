@@ -5,5 +5,9 @@
   "boards": [
     "m5stack/dial"
   ],
-  "upstream": "https://github.com/m5stack/M5Dial/blob/735eb55beefe6577c646ebf164a19793a01375d4/examples/Basic/display/display.ino"
+  "upstream": "https://github.com/m5stack/M5Dial/blob/735eb55beefe6577c646ebf164a19793a01375d4/examples/Basic/display/display.ino",
+  "tags": [
+    "example"
+  ],
+  "author_id": "m5stack"
 }
