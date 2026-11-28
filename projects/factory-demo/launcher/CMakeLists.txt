@@ -30,8 +30,6 @@ if(NOT CMAKE_BUILD_EARLY_EXPANSION)
         "${lgfx}/src/lgfx/v1/panel/*.cpp"
         "${lgfx}/src/lgfx/v1/platforms/arduino_default/*.cpp"
         "${lgfx}/src/lgfx/v1/platforms/esp32/*.cpp"
-        "${lgfx}/src/lgfx/v1/platforms/esp32s3/Bus_Parallel8.cpp"
-        "${lgfx}/src/lgfx/v1/platforms/esp32s3/Bus_Parallel16.cpp"
         "${lgfx}/src/lgfx/v1/touch/*.cpp"
     )
     file(GLOB_RECURSE lvgl_sources
@@ -85,6 +83,7 @@ if(NOT CMAKE_BUILD_EARLY_EXPANSION)
     )
     target_compile_options(${COMPONENT_LIB} PRIVATE
         -Wno-format
+        -Wno-array-bounds
         -Wno-missing-field-initializers
         -Wno-unused-variable
         -Wno-unused-function
