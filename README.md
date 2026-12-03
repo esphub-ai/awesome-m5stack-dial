@@ -13,6 +13,7 @@ EspHub projects and firmware examples for **M5Stack Dial** (`m5stack/dial`).
 | Slug | Name | Boards | EspHub Project ID |
 |---|---|---|---|
 | `factory-demo` | Dial Factory Demo | `m5stack/dial` | `55e65265-d83e-43ed-a248-a414beff6c22` |
+| `okou-planet-patrol` | [Okou Planet Patrol](projects/okou-planet-patrol/README.md) | `m5stack/dial` | `860f6db6-f318-485d-9341-775f6f556c94` |
 
 ## Local Validation & Build
 
